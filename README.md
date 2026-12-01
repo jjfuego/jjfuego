@@ -1,16 +1,16 @@
-## Hi there 👋
+# Jonny Jelinek
 
-<!--
-**jjfuego/jjfuego** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run [How To Earn Money](https://howto-earnmoney.com/), a site of free guides on side hustles, freelancing, AI tools and earning money online. No income promises.
 
-Here are some ideas to get you started:
+## Free calculators on the site
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Side-hustle income calculator](https://howto-earnmoney.com/tools/side-hustle-income-calculator/)
+- [Earnings-per-hour calculator](https://howto-earnmoney.com/tools/earnings-per-hour/)
+
+The site's source code is private.
+
+
+
+
+
+
